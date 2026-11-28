@@ -25,19 +25,6 @@ program goes from source code to a running process.
 These instructions assume a Linux machine (or WSL), because `fork()` and `ldd`
 are POSIX tools.
 
-### Prerequisites
-
-* GCC (GNU Compiler Collection)
-* GNU Make
-* `ldd` (ships with glibc)
-
-On Debian/Ubuntu:
-
-```bash
-sudo apt update
-sudo apt install gcc make binutils
-```
-
 ### Build
 
 Clone the repository and build all three executables with a single command:
@@ -107,36 +94,7 @@ The end of the README and the MIT LICENSE text:
 
 ![LICENSE](screenshots/06-license.png)
 
-## Support
-
-If a build fails with `gcc: command not found`, install the prerequisites shown
-above. If `fork()` cannot be resolved, you are compiling on native Windows
-instead of Linux or WSL.
-
-## Roadmap
-
-* 0.1 — initial release with the six Lab 5 exercises and written answers (current)
-
-## Contributing
-
-This repository is a graded course assignment, so changes are not being
-accepted. If you notice a typo, open an issue and it will be fixed.
-
-## Authors and acknowledgment
-
-Ahmed Walid
-
-The README layout follows the [makeareadme.com](https://www.makeareadme.com/)
-template. The examples follow the CSE233 Lab 5 handout on process management,
-and the Banana bread from the faculty café kept me company through the
-late-night debugging sessions while this was being finished.
-
 ## License
 
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file
 for details.
-
-## Project status
-
-Complete; this repository was submitted for grading and is kept public as a
-reference for the Lab 5 exercises.
